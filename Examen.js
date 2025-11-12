@@ -218,7 +218,7 @@ document.addEventListener("DOMContentLoaded", () => {
       return;
     }
     const html = arr.map(p => 
-      `<div>Nombre: ${p.nombre}, Precio: ${p.precio}, Categoría: ${p.categoria}, ${p.imagen}</div>`
+      `<div>Nombre: ${p.nombre}, Precio: ${p.precio}, Categoria: ${p.categoria}, ${p.imagen}</div>`
     ).join("");
     container.innerHTML = html;
   }
@@ -249,7 +249,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const totalTecnologia = productos
       .filter(p => p.categoria === "tecnologia")
       .reduce((acc, p) => acc + p.precio, 0);
-    container.innerHTML = `<p>Total Tecnología: $${totalTecnologia}</p>`;
+    container.innerHTML = `<p>Total Tecnologia: $${totalTecnologia}</p>`;
   });
 
   document.getElementById("f").addEventListener("click", () => {
@@ -260,18 +260,16 @@ document.addEventListener("DOMContentLoaded", () => {
     const categoria = "belleza";
     const catProductos = productos.filter(p => p.categoria === categoria);
     if (catProductos.length === 0) {
-      container.innerHTML = `<p>No hay productos en la categoría "${categoria}"</p>`;
+      container.innerHTML = `<p>No hay productos en la categoria "${categoria}"</p>`;
       return;
     }
     const suma = catProductos.reduce((acc, p) => acc + p.precio, 0);
     const promedio = (suma / catProductos.length).toFixed(2);
-    container.innerHTML = `<p>Promedio precio categoría "${categoria}": $${promedio}</p>`;
+    container.innerHTML = `<p>Promedio precio categoria "${categoria}": $${promedio}</p>`;
   });
 
   mostrarResultados(productos);
 });
 
 
-
-// JavaScript source code
 
